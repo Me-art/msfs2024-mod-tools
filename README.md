@@ -39,7 +39,7 @@ The validator recursively scans the entire mod library for every `manifest.json`
 |---|---|
 | `package_version` | Must follow semver format, e.g. `1.2.3` |
 | `minimum_game_version` | Must be ≥ `1.0.0` for native MSFS 2024 mods |
-| `content_type` | Must be a recognised value (`scenery`, `aircraft`, `livery`, etc.) |
+| `content_type` | Must be a recognised value (`scenery`, `aircraft`, `livery`, `input_profile`, etc.) |
 | `minimum_compatibility_version` | Required from SDK v1.6.25 — absence flags an outdated mod |
 | `package_order_hint` | Recommended for scenery mods to ensure predictable load order |
 | `title` / `creator` | Required informational fields |
